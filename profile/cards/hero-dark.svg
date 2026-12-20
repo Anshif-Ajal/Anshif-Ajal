@@ -139,10 +139,10 @@
     <text class="num ink" x="614" y="422" font-size="11.5" font-weight="700">UTC+05:30</text>
     <line x1="712" y1="404" x2="712" y2="432" stroke="#23232C" stroke-width="1" />
     <text class="mono dim" x="736" y="422" font-size="10.5" letter-spacing="1.2">REPOS</text>
-    <text class="num ink" x="790" y="422" font-size="11.5" font-weight="700">05</text>
+    <text class="num ink" x="790" y="422" font-size="11.5" font-weight="700">06</text>
     <line x1="830" y1="404" x2="830" y2="432" stroke="#23232C" stroke-width="1" />
     <text class="mono dim" x="854" y="422" font-size="10.5" letter-spacing="1.2">CONTRIB (52W)</text>
-    <text class="num accent" x="972" y="422" font-size="11.5" font-weight="700">12</text>
+    <text class="num accent" x="972" y="422" font-size="11.5" font-weight="700">14</text>
     <text class="mono dim" x="1252" y="422" font-size="10.5" letter-spacing="1.3" text-anchor="end">REV 02</text>
   
 </svg>

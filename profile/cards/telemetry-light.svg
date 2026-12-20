@@ -49,11 +49,11 @@
     
         <rect x="24" y="56" width="186" height="60" fill="#ECE7DD" stroke="#C81D11" stroke-width="1" />
         <text class="mono dim" x="36" y="76" font-size="9.5" letter-spacing="1.1">CONTRIB / 52W</text>
-        <text class="num accent" x="36" y="105" font-size="25" font-weight="700">12</text>
+        <text class="num accent" x="36" y="105" font-size="25" font-weight="700">14</text>
       
         <rect x="222" y="56" width="186" height="60" fill="#ECE7DD" stroke="#CDC5B7" stroke-width="1" />
         <text class="mono dim" x="234" y="76" font-size="9.5" letter-spacing="1.1">PUBLIC REPOS</text>
-        <text class="num ink" x="234" y="105" font-size="25" font-weight="700">5</text>
+        <text class="num ink" x="234" y="105" font-size="25" font-weight="700">6</text>
       
         <rect x="420" y="56" width="186" height="60" fill="#ECE7DD" stroke="#CDC5B7" stroke-width="1" />
         <text class="mono dim" x="432" y="76" font-size="9.5" letter-spacing="1.1">FOLLOWERS</text>
@@ -85,7 +85,10 @@
       <circle cx="388.2" cy="288" r="1.2" fill="#968E84" /><circle cx="399.4" cy="288" r="1.2" fill="#968E84" /><circle cx="410.7" cy="288" r="1.2" fill="#968E84" /><circle cx="421.9" cy="288" r="1.2" fill="#968E84" /><circle cx="433.2" cy="288" r="1.2" fill="#968E84" /><circle cx="444.4" cy="288" r="1.2" fill="#968E84" /><circle cx="455.7" cy="288" r="1.2" fill="#968E84" /><circle cx="466.9" cy="288" r="1.2" fill="#968E84" /><circle cx="478.2" cy="288" r="1.2" fill="#968E84" />
         <line x1="489.5" y1="288" x2="489.5" y2="240.0" stroke="#363237" stroke-width="1.5" />
         <circle cx="489.5" cy="240.0" r="2.8" fill="#C81D11" />
-      <circle cx="500.7" cy="288" r="1.2" fill="#968E84" /><circle cx="512.0" cy="288" r="1.2" fill="#968E84" /><circle cx="523.2" cy="288" r="1.2" fill="#968E84" /><circle cx="534.5" cy="288" r="1.2" fill="#968E84" /><circle cx="545.7" cy="288" r="1.2" fill="#968E84" /><circle cx="557.0" cy="288" r="1.2" fill="#968E84" /><circle cx="568.2" cy="288" r="1.2" fill="#968E84" /><circle cx="579.5" cy="288" r="1.2" fill="#968E84" /><circle cx="590.7" cy="288" r="1.2" fill="#968E84" /><circle cx="602.0" cy="288" r="1.2" fill="#968E84" />
+      <circle cx="500.7" cy="288" r="1.2" fill="#968E84" /><circle cx="512.0" cy="288" r="1.2" fill="#968E84" /><circle cx="523.2" cy="288" r="1.2" fill="#968E84" /><circle cx="534.5" cy="288" r="1.2" fill="#968E84" /><circle cx="545.7" cy="288" r="1.2" fill="#968E84" /><circle cx="557.0" cy="288" r="1.2" fill="#968E84" /><circle cx="568.2" cy="288" r="1.2" fill="#968E84" /><circle cx="579.5" cy="288" r="1.2" fill="#968E84" /><circle cx="590.7" cy="288" r="1.2" fill="#968E84" />
+        <line x1="602.0" y1="288" x2="602.0" y2="264.0" stroke="#363237" stroke-width="1.5" />
+        <circle cx="602.0" cy="264.0" r="2.8" fill="#C81D11" />
+      
     <text class="mono dim" x="28" y="306" font-size="9" letter-spacing="0.9">52W AGO</text>
     <text class="mono dim" x="602" y="306" font-size="9" letter-spacing="0.9" text-anchor="end">NOW</text>
   
