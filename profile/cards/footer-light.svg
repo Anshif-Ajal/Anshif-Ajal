@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="152" viewBox="0 0 1280 152" role="img" aria-label="Darkroom Roomba cat footer">
+  <title>Darkroom Roomba cat footer</title>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .num { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-variant-numeric: tabular-nums; }
+    .muted { fill: #645D57; }
+    .dim { fill: #968E84; }
+    .ink { fill: #111013; }
+    .ink-soft { fill: #363237; }
+    .accent { fill: #C81D11; }
+    .frame-a { opacity: 1; }
+    .frame-b { opacity: 0; }
+    
+    .roomba-ride {
+      transform: translateX(596px);
+      animation: roombaPatrol 12s linear -5.5s infinite;
+    }
+    @keyframes roombaPatrol {
+      0%, 100% { transform: translateX(48px); }
+      46% { transform: translateX(1152px); }
+      50% { transform: translateX(1148px); }
+      96% { transform: translateX(48px); }
+    }
+    .roomba-flip {
+      transform-origin: 38px 24px;
+      transform: scaleX(1);
+      animation: roombaTurn 12s steps(1, end) -5.5s infinite;
+    }
+    @keyframes roombaTurn {
+      0%, 47% { transform: scaleX(1); }
+      48%, 97% { transform: scaleX(-1); }
+      98%, 100% { transform: scaleX(1); }
+    }
+    .lidar-dot {
+      animation: lidarBlink 1.1s steps(1, end) infinite;
+    }
+    @keyframes lidarBlink {
+      0%, 55% { opacity: 1; }
+      56%, 100% { opacity: 0.25; }
+    }
+    .sweeper {
+      animation: sweepSpin 0.4s steps(1, end) infinite;
+    }
+    @keyframes sweepSpin {
+      0%, 49% { transform: scaleX(1); }
+      50%, 100% { transform: scaleX(0.4); }
+    }
+    .roomba-bonk-r { opacity: 0; animation: bonkR 12s steps(1, end) -5.5s infinite; }
+    .roomba-bonk-l { opacity: 0; animation: bonkL 12s steps(1, end) -5.5s infinite; }
+    @keyframes bonkR { 45%, 48% { opacity: 1; } 0%, 44%, 49%, 100% { opacity: 0; } }
+    @keyframes bonkL { 95%, 98% { opacity: 1; } 0%, 94%, 99%, 100% { opacity: 0; } }
+
+    .frame-a { animation: rbBlinkA 4.8s steps(1, end) infinite; }
+    .frame-b { animation: rbBlinkB 4.8s steps(1, end) infinite; }
+    @keyframes rbBlinkA { 0%, 84% { opacity: 1; } 85%, 93% { opacity: 0; } 94%, 100% { opacity: 1; } }
+    @keyframes rbBlinkB { 0%, 84% { opacity: 0; } 85%, 93% { opacity: 1; } 94%, 100% { opacity: 0; } }
+
+    .st-0 { animation: stBox0 5.2s steps(1, end) infinite; }
+    .st-1 { animation: stBox1 5.2s steps(1, end) infinite; }
+    .st-2 { animation: stBox2 5.2s steps(1, end) infinite; }
+    .st-3 { animation: stBox3 5.2s steps(1, end) infinite; }
+    .st-l-0 { animation: stLbl0 5.2s steps(1, end) infinite; }
+    .st-l-1 { animation: stLbl1 5.2s steps(1, end) infinite; }
+    .st-l-2 { animation: stLbl2 5.2s steps(1, end) infinite; }
+    .st-l-3 { animation: stLbl3 5.2s steps(1, end) infinite; }
+    @keyframes stBox0 { 0%, 24% { fill: #C81D11; stroke: #C81D11; } 25%, 100% { fill: #ECE7DD; stroke: #CDC5B7; } }
+    @keyframes stBox1 { 25%, 49% { fill: #C81D11; stroke: #C81D11; } 0%, 24%, 50%, 100% { fill: #ECE7DD; stroke: #CDC5B7; } }
+    @keyframes stBox2 { 50%, 74% { fill: #C81D11; stroke: #C81D11; } 0%, 49%, 75%, 100% { fill: #ECE7DD; stroke: #CDC5B7; } }
+    @keyframes stBox3 { 75%, 99% { fill: #C81D11; stroke: #C81D11; } 0%, 74%, 100% { fill: #ECE7DD; stroke: #CDC5B7; } }
+    @keyframes stLbl0 { 0%, 24% { fill: #FAF7F2; } 25%, 100% { fill: #645D57; } }
+    @keyframes stLbl1 { 25%, 49% { fill: #FAF7F2; } 0%, 24%, 50%, 100% { fill: #645D57; } }
+    @keyframes stLbl2 { 50%, 74% { fill: #FAF7F2; } 0%, 49%, 75%, 100% { fill: #645D57; } }
+    @keyframes stLbl3 { 75%, 99% { fill: #FAF7F2; } 0%, 74%, 100% { fill: #645D57; } }
+    .status-dot { animation: dotBeat 2s ease-in-out infinite; }
+    @keyframes dotBeat { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+  
+    @media (prefers-reduced-motion: reduce) {
+      .anim, .anim * { animation: none !important; transition: none !important; }
+      .frame-b { display: none !important; }
+      .frame-a { opacity: 1 !important; }
+      .blink-block { opacity: 1 !important; }
+      .laser-scan, .shutter-sweep { display: none !important; }
+      .sprint-wrap { transform: translateX(620px) !important; }
+      .sprint-trail { display: none !important; }
+      .roomba-ride { transform: translateX(596px) !important; }
+      .roomba-flip { transform: scaleX(1) !important; }
+      .roomba-bonk-r, .roomba-bonk-l { display: none !important; }
+    }
+  </style>
+  <rect x="0.5" y="0.5" width="1279" height="151" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" />
+  
+    <defs>
+      <pattern id="draft-dots" width="16" height="16" patternUnits="userSpaceOnUse">
+        <circle cx="8" cy="8" r="0.8" fill="#D5CDC0" />
+      </pattern>
+    </defs>
+    <rect x="1" y="1" width="1278" height="150" fill="url(#draft-dots)" />
+  
+    <defs>
+      <clipPath id="footer-stage-clip">
+        <rect x="1" y="19" width="1278" height="58" />
+      </clipPath>
+    </defs>
+
+    <!-- 35mm film sprocket strips top and bottom -->
+    <rect x="1" y="1" width="1278" height="18" fill="#ECE7DD" />
+    <rect x="18" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="56" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="94" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="132" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="170" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="208" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="246" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="284" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="322" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="360" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="398" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="436" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="474" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="512" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="550" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="588" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="626" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="664" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="702" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="740" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="778" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="816" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="854" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="892" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="930" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="968" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="1006" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="1044" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="1082" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="1120" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="1158" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="1196" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="1234" y="6" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" />
+    <line x1="0" y1="19" x2="1280" y2="19" stroke="#CDC5B7" stroke-width="1" />
+
+    <!-- Patrol strip: deadpan cat riding a Roomba wall-to-wall -->
+    <g clip-path="url(#footer-stage-clip)">
+      <text class="mono dim" x="28" y="39" font-size="9" letter-spacing="1.2">PATROL // ROOMBA_OS v2.4</text>
+      <text class="mono dim" x="1252" y="39" font-size="9" letter-spacing="1.2" text-anchor="end">STATUS: UNBOTHERED</text>
+
+      <line x1="20" y1="73" x2="1260" y2="73" stroke="#CDC5B7" stroke-width="1" stroke-dasharray="3 6" />
+      <!-- End bumper wall ticks -->
+      <line x1="36" y1="48" x2="36" y2="73" stroke="#9F9687" stroke-width="2" />
+      <line x1="1244" y1="48" x2="1244" y2="73" stroke="#9F9687" stroke-width="2" />
+
+      <rect class="lint l-0 anim" x="210" y="70" width="4" height="3" fill="#645D57" /><rect class="lint l-1 anim" x="385" y="70" width="4" height="3" fill="#968E84" /><rect class="lint l-2 anim" x="560" y="70" width="4" height="3" fill="#645D57" /><rect class="lint l-3 anim" x="745" y="70" width="4" height="3" fill="#968E84" /><rect class="lint l-4 anim" x="915" y="70" width="4" height="3" fill="#645D57" /><rect class="lint l-5 anim" x="1085" y="70" width="4" height="3" fill="#968E84" />
+
+      <!-- Wall bonk sparks -->
+      <text class="mono accent roomba-bonk-r anim" x="1234" y="46" font-size="9.5" font-weight="700" text-anchor="end">*bonk*</text>
+      <text class="mono accent roomba-bonk-l anim" x="46" y="46" font-size="9.5" font-weight="700">*bonk*</text>
+
+      <g class="roomba-ride anim">
+        <g transform="translate(0 28)">
+          <g class="roomba-flip anim">
+            <!-- Regal deadpan cat -->
+            <g class="frame-a anim" transform="translate(10 0) scale(3)"><path d="M10 0h1v1h-1zM14 0h1v1h-1zM1 1h1v1h-1zM9 1h1v1h-1zM11 1h1v1h-1zM13 1h1v1h-1zM15 1h1v1h-1zM1 2h1v1h-1zM9 2h7v1h-7zM1 3h1v1h-1zM9 3h1v1h-1zM11 3h3v1h-3zM15 3h1v1h-1zM1 4h1v1h-1zM9 4h7v1h-7zM1 5h2v1h-2zM5 5h10v1h-10zM2 6h13v1h-13zM2 7h13v1h-13zM2 8h13v1h-13zM3 9h11v1h-11z" fill="#141317" shape-rendering="crispEdges" /><path d="M10 1h1v1h-1zM14 1h1v1h-1z" fill="#5D5752" shape-rendering="crispEdges" /><path d="M10 3h1v1h-1zM14 3h1v1h-1z" fill="#C81D11" shape-rendering="crispEdges" /></g>
+            <g class="frame-b anim" transform="translate(10 0) scale(3)"><path d="M10 0h1v1h-1zM14 0h1v1h-1zM1 1h1v1h-1zM9 1h1v1h-1zM11 1h1v1h-1zM13 1h1v1h-1zM15 1h1v1h-1zM0 2h1v1h-1zM9 2h7v1h-7zM0 3h1v1h-1zM9 3h1v1h-1zM11 3h3v1h-3zM15 3h1v1h-1zM1 4h1v1h-1zM9 4h7v1h-7zM1 5h2v1h-2zM5 5h10v1h-10zM2 6h13v1h-13zM2 7h13v1h-13zM2 8h13v1h-13zM3 9h11v1h-11z" fill="#141317" shape-rendering="crispEdges" /><path d="M10 1h1v1h-1zM14 1h1v1h-1zM10 3h1v1h-1zM14 3h1v1h-1z" fill="#5D5752" shape-rendering="crispEdges" /></g>
+
+            <!-- Sleek Roomba deck + crimson LIDAR dome -->
+            <rect x="2" y="30" width="72" height="11" rx="2" fill="#1D1C21" stroke="#9F9687" stroke-width="1" />
+            <rect x="3" y="30" width="70" height="2" fill="#4E4A45" />
+            <rect x="52" y="26" width="12" height="4" fill="#1D1C21" stroke="#9F9687" stroke-width="1" />
+            <rect class="lidar-dot anim" x="55" y="24" width="6" height="3" fill="#C81D11" />
+            <!-- Front crimson bumper + sensor slit -->
+            <rect x="72" y="32" width="3" height="7" fill="#C81D11" />
+            <!-- Wheels + subtle spinning brush tick -->
+            <rect x="12" y="41" width="12" height="4" fill="#C81D11" opacity="0.85" />
+            <rect x="48" y="41" width="12" height="4" fill="#C81D11" opacity="0.85" />
+            <g transform="translate(69 42)">
+              <rect class="sweeper anim" x="0" y="0" width="8" height="2" fill="#645D57" />
+            </g>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <line x1="0" y1="78" x2="1280" y2="78" stroke="#CDC5B7" stroke-width="1" />
+    <text class="mono accent" x="28" y="110" font-size="14" font-weight="700">$</text>
+    <text class="mono ink" x="48" y="110" font-size="14">git push origin main</text>
+
+    
+        <rect class="st-box st-0 anim" x="468" y="92" width="94" height="26" fill="#C81D11" stroke="#C81D11" stroke-width="1" />
+        <text class="mono st-lbl st-l-0 anim" x="515" y="109" font-size="10" font-weight="700" fill="#FAF7F2" text-anchor="middle" letter-spacing="1.2">EXPOSE</text>
+        <text class="mono dim" x="574" y="110" font-size="11" text-anchor="middle">→</text>
+      
+        <rect class="st-box st-1 anim" x="586" y="92" width="94" height="26" fill="#ECE7DD" stroke="#CDC5B7" stroke-width="1" />
+        <text class="mono st-lbl st-l-1 anim" x="633" y="109" font-size="10" font-weight="700" fill="#645D57" text-anchor="middle" letter-spacing="1.2">FIX</text>
+        <text class="mono dim" x="692" y="110" font-size="11" text-anchor="middle">→</text>
+      
+        <rect class="st-box st-2 anim" x="704" y="92" width="94" height="26" fill="#ECE7DD" stroke="#CDC5B7" stroke-width="1" />
+        <text class="mono st-lbl st-l-2 anim" x="751" y="109" font-size="10" font-weight="700" fill="#645D57" text-anchor="middle" letter-spacing="1.2">SCAN</text>
+        <text class="mono dim" x="810" y="110" font-size="11" text-anchor="middle">→</text>
+      
+        <rect class="st-box st-3 anim" x="822" y="92" width="94" height="26" fill="#ECE7DD" stroke="#CDC5B7" stroke-width="1" />
+        <text class="mono st-lbl st-l-3 anim" x="869" y="109" font-size="10" font-weight="700" fill="#645D57" text-anchor="middle" letter-spacing="1.2">ARCHIVE</text>
+        
+      
+
+    <rect class="status-dot anim" x="1084" y="102" width="7" height="7" fill="#C81D11" />
+    <text class="mono accent" x="1252" y="110" font-size="11.5" font-weight="700" text-anchor="end" letter-spacing="1.2">FRAME 36/36 · LIVE</text>
+
+    <line x1="0" y1="133" x2="1280" y2="133" stroke="#CDC5B7" stroke-width="1" />
+    <rect x="1" y="134" width="1278" height="17" fill="#ECE7DD" />
+    <rect x="18" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="56" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="94" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="132" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="170" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="208" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="246" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="284" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="322" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="360" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="398" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="436" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="474" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="512" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="550" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="588" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="626" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="664" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="702" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="740" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="778" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="816" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="854" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="892" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="930" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="968" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="1006" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="1044" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="1082" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="1120" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="1158" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="1196" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" /><rect x="1234" y="138" width="16" height="8" rx="1.5" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" />
+  
+</svg>

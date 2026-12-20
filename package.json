@@ -1,0 +1,17 @@
+{
+  "name": "anshif-ajal-github-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch": "node profile/fetch.mjs",
+    "render": "node profile/render.mjs",
+    "build": "node profile/fetch.mjs && node profile/render.mjs",
+    "preview": "node profile/preview.mjs",
+    "verify": "node profile/verify.mjs"
+  },
+  "dependencies": {
+    "sharp": "^0.33.5",
+    "simple-icons": "^14.12.0"
+  }
+}

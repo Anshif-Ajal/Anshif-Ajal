@@ -1,0 +1,176 @@
+{
+  "owner": {
+    "fullName": "Anshif Ajal K",
+    "headerName": "ANSHIF",
+    "username": "Anshif-Ajal",
+    "role": "AI Engineer · B.Tech CSE Student (Year III)",
+    "location": "Kerala, India",
+    "timezone": "UTC+05:30",
+    "since": "2024",
+    "avatarPath": "profile/avatar.jpg"
+  },
+  "data": {
+    "preserveCuratedLanguages": true
+  },
+  "avatar": {
+    "grid": 54,
+    "cropScale": 0.96,
+    "offsetY": 0.0,
+    "contrast": 1.08,
+    "gamma": 0.9
+  },
+  "themes": {
+    "dark": {
+      "bg": "#08080A",
+      "surface": "#0E0E12",
+      "tile": "#121217",
+      "grid": "#23232C",
+      "dotGrid": "#1A1A22",
+      "borderStrong": "#3D3D4A",
+      "ink": "#F2EFE9",
+      "inkSoft": "#C5C0B8",
+      "muted": "#827E88",
+      "dim": "#4E4C56",
+      "accent": "#FF2B1F",
+      "accentDeep": "#8E140E",
+      "accentSoft": "#2D0B09",
+      "accentInk": "#FFFFFF",
+      "heat0": "#23232C",
+      "heat1": "#5E1612",
+      "heat2": "#A31E16",
+      "heat3": "#D9261C",
+      "heat4": "#FF2B1F",
+      "catBody": "#EAE6DE",
+      "catShade": "#313038",
+      "eyeHex": "#FF2B1F"
+    },
+    "light": {
+      "bg": "#F4F0E8",
+      "surface": "#ECE7DD",
+      "tile": "#E5DFD3",
+      "grid": "#CDC5B7",
+      "dotGrid": "#D5CDC0",
+      "borderStrong": "#9F9687",
+      "ink": "#111013",
+      "inkSoft": "#363237",
+      "muted": "#645D57",
+      "dim": "#968E84",
+      "accent": "#C81D11",
+      "accentDeep": "#7C1008",
+      "accentSoft": "#F1D6D3",
+      "accentInk": "#FAF7F2",
+      "heat0": "#C9C1B3",
+      "heat1": "#E6ABA5",
+      "heat2": "#DB7066",
+      "heat3": "#CD352A",
+      "heat4": "#C81D11",
+      "catBody": "#141317",
+      "catShade": "#5D5752",
+      "eyeHex": "#C81D11"
+    }
+  },
+  "changelog": [
+    {
+      "tag": "feat",
+      "message": "Building live AI/ML simulations: SGD/Adam, attention & backprop",
+      "date": "2026"
+    },
+    {
+      "tag": "ship",
+      "message": "Shipped NanoInfer: C++ transformer runtime with INT8 quant & KV-cache",
+      "date": "2026"
+    },
+    {
+      "tag": "ship",
+      "message": "Shipped Inkwell: zero-network AES-256-GCM encrypted Android diary",
+      "date": "2026"
+    },
+    {
+      "tag": "init",
+      "message": "Started B.Tech CSE in Kerala · C, C++, Python & systems fundamentals",
+      "date": "2024"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "slug": "python" },
+    { "name": "C", "slug": "c" },
+    { "name": "C++", "slug": "cplusplus" },
+    { "name": "PyTorch", "slug": "pytorch" },
+    { "name": "NumPy", "slug": "numpy" },
+    { "name": "Git", "slug": "git" },
+    { "name": "GitHub", "slug": "github" },
+    { "name": "Linux", "slug": "linux" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "React", "slug": "react" },
+    { "name": "Next.js", "slug": "nextdotjs" },
+    { "name": "Flutter", "slug": "flutter" },
+    { "name": "Dart", "slug": "dart" },
+    { "name": "PostgreSQL", "slug": "postgresql" },
+    { "name": "Supabase", "slug": "supabase" },
+    { "name": "Three.js", "slug": "threedotjs" }
+  ],
+  "curatedLanguages": [
+    { "name": "Python", "percentage": 34, "bytes": 284120, "repos": 9 },
+    { "name": "C++", "percentage": 25, "bytes": 206040, "repos": 6 },
+    { "name": "TypeScript", "percentage": 20, "bytes": 162830, "repos": 5 },
+    { "name": "C", "percentage": 11, "bytes": 94710, "repos": 4 },
+    { "name": "Dart", "percentage": 7, "bytes": 56490, "repos": 2 },
+    { "name": "GLSL", "percentage": 3, "bytes": 26580, "repos": 1 }
+  ],
+  "projects": [
+    {
+      "id": "inkwell",
+      "name": "Inkwell",
+      "repo": "Anshif-Ajal/inkwell",
+      "url": "https://github.com/Anshif-Ajal/inkwell",
+      "description": "Offline-first encrypted Android diary with zero INTERNET permission and FTS5 search.",
+      "language": "Dart",
+      "tags": ["Flutter", "AES-256-GCM", "SQLite-FTS5"],
+      "motif": "vault"
+    },
+    {
+      "id": "nanoinfer",
+      "name": "NanoInfer",
+      "repo": "Anshif-Ajal/nanoinfer",
+      "url": "https://github.com/Anshif-Ajal/nanoinfer",
+      "description": "Minimal C++ transformer inference engine with INT8 quantization, KV-cache & AVX2 kernels.",
+      "language": "C++",
+      "tags": ["C++17", "KV-Cache", "INT8-Quant"],
+      "motif": "tensor"
+    },
+    {
+      "id": "ml-exhibition",
+      "name": "ML Exhibition",
+      "repo": "Anshif-Ajal/anshif-ajal-k-museum",
+      "url": "https://github.com/Anshif-Ajal/anshif-ajal-k-museum",
+      "description": "Brutalist 3D museum running live SGD, attention and backprop sims in the browser.",
+      "language": "TypeScript",
+      "tags": ["Three.js", "GLSL", "AI-Sims"],
+      "motif": "planes"
+    },
+    {
+      "id": "neural-math-core",
+      "name": "Neural Math Core",
+      "repo": "Anshif-Ajal/anshif-ajal-k-museum",
+      "url": "https://github.com/Anshif-Ajal/anshif-ajal-k-museum",
+      "description": "Zero-dependency analytical gradients, multi-head attention and MLP backprop engine.",
+      "language": "TypeScript",
+      "tags": ["Backprop", "Transformers", "Optimization"],
+      "motif": "contours"
+    }
+  ],
+  "links": [
+    {
+      "id": "github",
+      "label": "GITHUB",
+      "sublabel": "github.com/Anshif-Ajal",
+      "url": "https://github.com/Anshif-Ajal",
+      "slug": "github"
+    }
+  ],
+  "footer": {
+    "command": "git push origin main",
+    "stages": ["expose", "fix", "scan", "archive"],
+    "status": "FRAME 36/36 · LIVE"
+  }
+}
