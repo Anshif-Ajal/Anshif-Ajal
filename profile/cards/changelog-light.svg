@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="268" viewBox="0 0 1280 268" role="img" aria-label="Exposure log timeline">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="320" viewBox="0 0 880 320" role="img" aria-label="Exposure log timeline">
   <title>Exposure log timeline</title>
   <style>
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
@@ -12,23 +12,14 @@
     .frame-a { opacity: 1; }
     .frame-b { opacity: 0; }
     
-    .iris-ring {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: irisSpin 14s linear infinite;
-    }
-    @keyframes irisSpin {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
-    }
-    .active-flash {
-      animation: rowFlash 8s steps(1, end) infinite;
-    }
+    .iris-ring { transform-box: fill-box; transform-origin: center; animation: irisSpin 14s linear infinite; }
+    @keyframes irisSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    .active-flash { animation: rowFlash 8s steps(1, end) infinite; }
     @keyframes rowFlash {
       0%, 24.9% { transform: translateY(0px); }
-      25%, 49.9% { transform: translateY(55.50px); }
-      50%, 74.9% { transform: translateY(111.00px); }
-      75%, 100% { transform: translateY(166.50px); }
+      25%, 49.9% { transform: translateY(68px); }
+      50%, 74.9% { transform: translateY(136px); }
+      75%, 100% { transform: translateY(204px); }
     }
   
     @media (prefers-reduced-motion: reduce) {
@@ -37,30 +28,26 @@
       .frame-a { opacity: 1 !important; }
       .blink-block { opacity: 1 !important; }
       .laser-scan, .shutter-sweep { display: none !important; }
-      .sprint-wrap { transform: translateX(620px) !important; }
-      .sprint-trail { display: none !important; }
-      .roomba-ride { transform: translateX(596px) !important; }
+      .roomba-ride { transform: translateX(396px) !important; }
       .roomba-flip { transform: scaleX(1) !important; }
       .roomba-bonk-r, .roomba-bonk-l { display: none !important; }
     }
   </style>
-  <rect x="0.5" y="0.5" width="1279" height="267" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="879" height="319" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" />
   
     <defs>
       <pattern id="draft-dots" width="16" height="16" patternUnits="userSpaceOnUse">
         <circle cx="8" cy="8" r="0.8" fill="#D5CDC0" />
       </pattern>
     </defs>
-    <rect x="1" y="1" width="1278" height="266" fill="url(#draft-dots)" />
+    <rect x="1" y="1" width="878" height="318" fill="url(#draft-dots)" />
   
-    <line x1="0" y1="46" x2="1280" y2="46" stroke="#CDC5B7" stroke-width="1" />
-    <rect x="0" y="0" width="3" height="46" fill="#C81D11" />
-    <text class="mono accent" x="28" y="28" font-size="11" font-weight="700" letter-spacing="1.6">PLATE 01</text>
-    <text class="mono ink" x="108" y="28" font-size="11" font-weight="700" letter-spacing="1.6">/ EXPOSURE LOG</text>
-    <text class="mono dim" x="244" y="28" font-size="10.5" letter-spacing="1.1">CONTACT STRIP · 04 FRAMES</text>
+    <line x1="0" y1="48" x2="880" y2="48" stroke="#CDC5B7" stroke-width="1" />
+    <rect x="0" y="0" width="3" height="48" fill="#C81D11" />
+    <text class="mono accent" x="24" y="29" font-size="12" font-weight="700" letter-spacing="1.5">PLATE 01</text>
+    <text class="mono ink" x="108" y="29" font-size="12" font-weight="700" letter-spacing="1.5">/ EXPOSURE LOG</text>
 
-    <!-- Rotating aperture dial icon top-right -->
-    <g transform="translate(1240 23)">
+    <g transform="translate(842 24)">
       <circle cx="0" cy="0" r="11" fill="none" stroke="#9F9687" stroke-width="1" />
       <g class="iris-ring anim">
         <line x1="0" y1="-11" x2="0" y2="-6" stroke="#C81D11" stroke-width="1.5" />
@@ -71,42 +58,40 @@
       </g>
     </g>
 
-    <!-- Continuous vertical crimson plumb-line spine -->
-    <line x1="92" y1="46" x2="92" y2="268" stroke="#CDC5B7" stroke-width="1" />
-    <rect class="active-flash anim" x="90" y="47" width="4" height="53.5" fill="#C81D11" opacity="0.9" />
-
+    <line x1="76" y1="48" x2="76" y2="320" stroke="#CDC5B7" stroke-width="1" />
+    <rect class="active-flash anim" x="74" y="49" width="4" height="66" fill="#C81D11" opacity="0.9" />
     
         
-        <text class="num dim" x="34" y="78.75" font-size="11" letter-spacing="1.2">P.01</text>
-        <rect x="86" y="68.8" width="12" height="12" transform="rotate(45 92 74.8)" fill="#C81D11" stroke="#C81D11" stroke-width="1.2" />
-        <text class="num muted" x="150" y="78.75" font-size="12" font-weight="700" letter-spacing="1">2026</text>
-        <text class="mono ink" x="218" y="78.75" font-size="14.5">Building live AI/ML simulations: SGD/Adam, attention &amp; backprop</text>
-        <rect x="1174" y="64.8" width="76" height="20" fill="#F1D6D3" stroke="#C81D11" stroke-width="1" />
-        <text class="mono" x="1212" y="78.75" font-size="10" font-weight="700" fill="#C81D11" text-anchor="middle" letter-spacing="1.2">FEAT</text>
+        <text class="num dim" x="24" y="86" font-size="11.5">P.01</text>
+        <rect x="70" y="76" width="12" height="12" transform="rotate(45 76 82)" fill="#C81D11" stroke="#C81D11" stroke-width="1.2" />
+        <text class="num muted" x="102" y="86" font-size="12.5" font-weight="700">2026</text>
+        <text class="mono ink" x="164" y="77" font-size="14">Building live AI/ML simulations: SGD/Adam, attention &amp;</text><text class="mono ink" x="164" y="96" font-size="14">backprop</text>
+        <rect x="788" y="70" width="68" height="24" fill="#F1D6D3" stroke="#C81D11" stroke-width="1" />
+        <text class="mono" x="822" y="86" font-size="11" font-weight="700" fill="#C81D11" text-anchor="middle" letter-spacing="1">FEAT</text>
       
-        <line x1="132" y1="101.5" x2="1252" y2="101.5" stroke="#CDC5B7" stroke-width="1" />
-        <text class="num dim" x="34" y="134.25" font-size="11" letter-spacing="1.2">P.02</text>
-        <rect x="86" y="124.3" width="12" height="12" transform="rotate(45 92 130.3)" fill="#ECE7DD" stroke="#9F9687" stroke-width="1.2" />
-        <text class="num muted" x="150" y="134.25" font-size="12" font-weight="700" letter-spacing="1">2026</text>
-        <text class="mono ink" x="218" y="134.25" font-size="14.5">Shipped NanoInfer: C++ transformer runtime with INT8 quant &amp; KV-cache</text>
-        <rect x="1174" y="120.3" width="76" height="20" fill="#E5DFD3" stroke="#CDC5B7" stroke-width="1" />
-        <text class="mono" x="1212" y="134.25" font-size="10" font-weight="700" fill="#645D57" text-anchor="middle" letter-spacing="1.2">SHIP</text>
+        <line x1="94" y1="116" x2="856" y2="116" stroke="#CDC5B7" stroke-width="1" />
+        <text class="num dim" x="24" y="154" font-size="11.5">P.02</text>
+        <rect x="70" y="144" width="12" height="12" transform="rotate(45 76 150)" fill="#ECE7DD" stroke="#9F9687" stroke-width="1.2" />
+        <text class="num muted" x="102" y="154" font-size="12.5" font-weight="700">2026</text>
+        <text class="mono ink" x="164" y="145" font-size="14">Shipped NanoInfer: C++ transformer runtime with INT8</text><text class="mono ink" x="164" y="164" font-size="14">quant &amp; KV-cache</text>
+        <rect x="788" y="138" width="68" height="24" fill="#E5DFD3" stroke="#CDC5B7" stroke-width="1" />
+        <text class="mono" x="822" y="154" font-size="11" font-weight="700" fill="#645D57" text-anchor="middle" letter-spacing="1">SHIP</text>
       
-        <line x1="132" y1="157.0" x2="1252" y2="157.0" stroke="#CDC5B7" stroke-width="1" />
-        <text class="num dim" x="34" y="189.75" font-size="11" letter-spacing="1.2">P.03</text>
-        <rect x="86" y="179.8" width="12" height="12" transform="rotate(45 92 185.8)" fill="#ECE7DD" stroke="#9F9687" stroke-width="1.2" />
-        <text class="num muted" x="150" y="189.75" font-size="12" font-weight="700" letter-spacing="1">2026</text>
-        <text class="mono ink" x="218" y="189.75" font-size="14.5">Shipped Inkwell: zero-network AES-256-GCM encrypted Android diary</text>
-        <rect x="1174" y="175.8" width="76" height="20" fill="#E5DFD3" stroke="#CDC5B7" stroke-width="1" />
-        <text class="mono" x="1212" y="189.75" font-size="10" font-weight="700" fill="#645D57" text-anchor="middle" letter-spacing="1.2">SHIP</text>
+        <line x1="94" y1="184" x2="856" y2="184" stroke="#CDC5B7" stroke-width="1" />
+        <text class="num dim" x="24" y="222" font-size="11.5">P.03</text>
+        <rect x="70" y="212" width="12" height="12" transform="rotate(45 76 218)" fill="#ECE7DD" stroke="#9F9687" stroke-width="1.2" />
+        <text class="num muted" x="102" y="222" font-size="12.5" font-weight="700">2026</text>
+        <text class="mono ink" x="164" y="213" font-size="14">Shipped Inkwell: zero-network AES-256-GCM encrypted</text><text class="mono ink" x="164" y="232" font-size="14">Android diary</text>
+        <rect x="788" y="206" width="68" height="24" fill="#E5DFD3" stroke="#CDC5B7" stroke-width="1" />
+        <text class="mono" x="822" y="222" font-size="11" font-weight="700" fill="#645D57" text-anchor="middle" letter-spacing="1">SHIP</text>
       
-        <line x1="132" y1="212.5" x2="1252" y2="212.5" stroke="#CDC5B7" stroke-width="1" />
-        <text class="num dim" x="34" y="245.25" font-size="11" letter-spacing="1.2">P.04</text>
-        <rect x="86" y="235.3" width="12" height="12" transform="rotate(45 92 241.3)" fill="#ECE7DD" stroke="#9F9687" stroke-width="1.2" />
-        <text class="num muted" x="150" y="245.25" font-size="12" font-weight="700" letter-spacing="1">2024</text>
-        <text class="mono ink" x="218" y="245.25" font-size="14.5">Started B.Tech CSE in Kerala · C, C++, Python &amp; systems fundamentals</text>
-        <rect x="1174" y="231.3" width="76" height="20" fill="#E5DFD3" stroke="#CDC5B7" stroke-width="1" />
-        <text class="mono" x="1212" y="245.25" font-size="10" font-weight="700" fill="#645D57" text-anchor="middle" letter-spacing="1.2">INIT</text>
+        <line x1="94" y1="252" x2="856" y2="252" stroke="#CDC5B7" stroke-width="1" />
+        <text class="num dim" x="24" y="290" font-size="11.5">P.04</text>
+        <rect x="70" y="280" width="12" height="12" transform="rotate(45 76 286)" fill="#ECE7DD" stroke="#9F9687" stroke-width="1.2" />
+        <text class="num muted" x="102" y="290" font-size="12.5" font-weight="700">2024</text>
+        <text class="mono ink" x="164" y="281" font-size="14">Started B.Tech CSE in Kerala · C, C++, Python &amp; systems</text><text class="mono ink" x="164" y="300" font-size="14">fundamentals</text>
+        <rect x="788" y="274" width="68" height="24" fill="#E5DFD3" stroke="#CDC5B7" stroke-width="1" />
+        <text class="mono" x="822" y="290" font-size="11" font-weight="700" fill="#645D57" text-anchor="middle" letter-spacing="1">INIT</text>
       
   
 </svg>

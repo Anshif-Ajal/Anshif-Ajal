@@ -14,37 +14,22 @@ function getCardOrder(config) {
     "hero",
     "changelog",
     "arsenal",
-    ["telemetry", "languages"],
+    "telemetry",
+    "languages",
     "cadence",
     "shipped-heading",
-    ...chunkPairs(config.projects.map((p) => `project-${p.id}`)),
-    config.links.map((l) => `link-${l.id}`),
+    ...config.projects.map((p) => `project-${p.id}`),
+    ...config.links.map((l) => `link-${l.id}`),
     "footer",
   ];
 }
 
-function chunkPairs(arr) {
-  const out = [];
-  for (let i = 0; i < arr.length; i += 2) {
-    out.push(arr.slice(i, i + 2));
-  }
-  return out;
-}
-
 function renderRows(order, mode) {
   return order
-    .map((entry) => {
-      if (Array.isArray(entry)) {
-        const cols = entry
-          .map(
-            (name) =>
-              `<img src="/cards/${name}-${mode}.svg" alt="${name} ${mode}" />`
-          )
-          .join("");
-        return `<div class="row row-split" style="grid-template-columns: repeat(${entry.length}, minmax(0, 1fr))">${cols}</div>`;
-      }
-      return `<div class="row"><img src="/cards/${entry}-${mode}.svg" alt="${entry} ${mode}" /></div>`;
-    })
+    .map(
+      (name) =>
+        `<div class="row"><img src="/cards/${name}-${mode}.svg" alt="${name} ${mode}" /></div>`
+    )
     .join("\n");
 }
 
@@ -90,24 +75,9 @@ function buildHtml(config) {
       border-bottom: 1px solid var(--ui-border);
       backdrop-filter: blur(8px);
     }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 12px;
-      letter-spacing: 0.1em;
-    }
-    .dot {
-      width: 8px;
-      height: 8px;
-      background: var(--ui-accent);
-      display: inline-block;
-    }
-    .controls {
-      display: flex;
-      gap: 6px;
-      flex-wrap: wrap;
-    }
+    .brand { display: flex; align-items: center; gap: 10px; font-size: 12px; letter-spacing: 0.1em; }
+    .dot { width: 8px; height: 8px; background: var(--ui-accent); display: inline-block; }
+    .controls { display: flex; gap: 6px; flex-wrap: wrap; }
     button {
       appearance: none;
       border: 1px solid var(--ui-border);
@@ -123,42 +93,25 @@ function buildHtml(config) {
     button:hover { color: var(--ui-ink); border-color: #3a3a44; }
     button.active {
       background: var(--ui-accent);
-      color: #070708;
+      color: #ffffff;
       border-color: var(--ui-accent);
       font-weight: 700;
     }
-    main {
-      padding: 28px 20px 60px;
-      margin: 0 auto;
-      max-width: 1920px;
-    }
-    .stage {
-      display: grid;
-      gap: 28px;
-    }
-    .stage.stacked {
-      max-width: 960px;
-      margin: 0 auto;
-      grid-template-columns: 1fr;
-    }
-    .stage.side-by-side {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
+    main { padding: 28px 20px 60px; margin: 0 auto; max-width: 1920px; }
+    .stage { display: grid; gap: 28px; }
+    .stage.stacked { max-width: 916px; margin: 0 auto; grid-template-columns: 1fr; }
+    .stage.side-by-side { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+    .stage.dark-only .panel-light,
+    .stage.light-only .panel-dark { display: none; }
+    .stage.dark-only,
+    .stage.light-only { max-width: 916px; margin: 0 auto; grid-template-columns: 1fr; }
+    .stage.mobile {
+      grid-template-columns: repeat(2, 390px);
+      justify-content: center;
       align-items: start;
     }
-    .stage.dark-only .panel-light,
-    .stage.light-only .panel-dark {
-      display: none;
-    }
-    .stage.dark-only,
-    .stage.light-only {
-      max-width: 960px;
-      margin: 0 auto;
-      grid-template-columns: 1fr;
-    }
-    .panel {
-      border: 1px solid var(--ui-border);
-      padding: 18px;
-    }
+    .stage.mobile .panel { padding: 12px; border-radius: 18px; }
+    .panel { border: 1px solid var(--ui-border); padding: 18px; }
     .panel-dark { background: #0d1117; }
     .panel-light { background: #ffffff; border-color: #d0d7de; }
     .panel-label {
@@ -175,18 +128,19 @@ function buildHtml(config) {
     .panel-dark .panel-label { color: #9aa2ad; border-color: #21262d; }
     .stack { display: flex; flex-direction: column; gap: 10px; }
     .row { width: 100%; }
-    .row-split { display: grid; gap: 12px; }
     img { width: 100%; height: auto; display: block; }
     @media (max-width: 980px) {
       .stage.side-by-side { grid-template-columns: 1fr; }
+      .stage.mobile { grid-template-columns: 390px; }
     }
   </style>
 </head>
 <body>
   <header>
-    <div class="brand"><span class="dot"></span><span>${config.owner.username} / PROFILE CARDS PREVIEW</span></div>
+    <div class="brand"><span class="dot"></span><span>${config.owner.username} / 880PX MOBILE-FIRST PREVIEW</span></div>
     <div class="controls" id="controls">
       <button data-mode="side-by-side" class="active">Side-by-Side</button>
+      <button data-mode="mobile">Mobile (390px)</button>
       <button data-mode="stacked">Stacked</button>
       <button data-mode="dark-only">Dark Only</button>
       <button data-mode="light-only">Light Only</button>

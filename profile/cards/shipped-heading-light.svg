@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="56" viewBox="0 0 1280 56" role="img" aria-label="Selected systems heading">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="58" viewBox="0 0 880 58" role="img" aria-label="Selected systems heading">
   <title>Selected systems heading</title>
   <style>
     .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
@@ -25,31 +25,27 @@
       .frame-a { opacity: 1 !important; }
       .blink-block { opacity: 1 !important; }
       .laser-scan, .shutter-sweep { display: none !important; }
-      .sprint-wrap { transform: translateX(620px) !important; }
-      .sprint-trail { display: none !important; }
-      .roomba-ride { transform: translateX(596px) !important; }
+      .roomba-ride { transform: translateX(396px) !important; }
       .roomba-flip { transform: scaleX(1) !important; }
       .roomba-bonk-r, .roomba-bonk-l { display: none !important; }
     }
   </style>
-  <rect x="0.5" y="0.5" width="1279" height="55" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="879" height="57" fill="#F4F0E8" stroke="#CDC5B7" stroke-width="1" />
   
     <defs>
       <pattern id="draft-dots" width="16" height="16" patternUnits="userSpaceOnUse">
         <circle cx="8" cy="8" r="0.8" fill="#D5CDC0" />
       </pattern>
     </defs>
-    <rect x="1" y="1" width="1278" height="54" fill="url(#draft-dots)" />
+    <rect x="1" y="1" width="878" height="56" fill="url(#draft-dots)" />
   
-    <defs>
-      <clipPath id="peek-clip"><rect x="1160" y="2" width="96" height="53" /></clipPath>
-    </defs>
-    <rect x="0" y="0" width="3" height="56" fill="#C81D11" />
-    <text class="mono accent" x="28" y="33" font-size="11" font-weight="700" letter-spacing="1.6">PLATE 06</text>
-    <text class="mono ink" x="108" y="33" font-size="11" font-weight="700" letter-spacing="1.6">/ SELECTED SYSTEMS</text>
-    <text class="mono dim" x="292" y="33" font-size="10.5" letter-spacing="1.1">4 EXHIBITS</text>
+    <defs><clipPath id="peek-clip"><rect x="770" y="2" width="96" height="55" /></clipPath></defs>
+    <rect x="0" y="0" width="3" height="58" fill="#C81D11" />
+    <text class="mono accent" x="24" y="34" font-size="12" font-weight="700" letter-spacing="1.5">PLATE 06</text>
+    <text class="mono ink" x="108" y="34" font-size="12" font-weight="700" letter-spacing="1.5">/ SELECTED SYSTEMS</text>
+    <text class="mono dim" x="308" y="34" font-size="11" letter-spacing="1">4 EXHIBITS</text>
     <g clip-path="url(#peek-clip)">
-      <g class="peek-bob anim"><g class="frame-a anim" transform="translate(1180 34) scale(4)"><path d="M2 0h1v1h-1zM10 0h1v1h-1zM1 1h1v1h-1zM3 1h1v1h-1zM9 1h1v1h-1zM11 1h1v1h-1zM1 2h11v1h-11zM1 3h2v1h-2zM5 3h3v1h-3zM10 3h2v1h-2zM1 4h11v1h-11zM2 5h9v1h-9z" fill="#141317" shape-rendering="crispEdges" /><path d="M2 1h1v1h-1zM10 1h1v1h-1z" fill="#5D5752" shape-rendering="crispEdges" /><path d="M3 3h2v1h-2zM8 3h2v1h-2z" fill="#C81D11" shape-rendering="crispEdges" /></g><g class="frame-b anim" transform="translate(1180 34) scale(4)"><path d="M2 0h1v1h-1zM10 0h1v1h-1zM1 1h1v1h-1zM3 1h1v1h-1zM9 1h1v1h-1zM11 1h1v1h-1zM1 2h11v1h-11zM1 3h2v1h-2zM5 3h3v1h-3zM10 3h2v1h-2zM1 4h11v1h-11zM2 5h9v1h-9z" fill="#141317" shape-rendering="crispEdges" /><path d="M2 1h1v1h-1zM10 1h1v1h-1zM3 3h2v1h-2zM8 3h2v1h-2z" fill="#5D5752" shape-rendering="crispEdges" /></g></g>
+      <g class="peek-bob anim"><g class="frame-a anim" transform="translate(788 34) scale(4.2)"><path d="M2 0h1v1h-1zM10 0h1v1h-1zM1 1h1v1h-1zM3 1h1v1h-1zM9 1h1v1h-1zM11 1h1v1h-1zM1 2h11v1h-11zM1 3h2v1h-2zM5 3h3v1h-3zM10 3h2v1h-2zM1 4h11v1h-11zM2 5h9v1h-9z" fill="#141317" shape-rendering="crispEdges" /><path d="M2 1h1v1h-1zM10 1h1v1h-1z" fill="#5D5752" shape-rendering="crispEdges" /><path d="M3 3h2v1h-2zM8 3h2v1h-2z" fill="#C81D11" shape-rendering="crispEdges" /></g><g class="frame-b anim" transform="translate(788 34) scale(4.2)"><path d="M2 0h1v1h-1zM10 0h1v1h-1zM1 1h1v1h-1zM3 1h1v1h-1zM9 1h1v1h-1zM11 1h1v1h-1zM1 2h11v1h-11zM1 3h2v1h-2zM5 3h3v1h-3zM10 3h2v1h-2zM1 4h11v1h-11zM2 5h9v1h-9z" fill="#141317" shape-rendering="crispEdges" /><path d="M2 1h1v1h-1zM10 1h1v1h-1zM3 3h2v1h-2zM8 3h2v1h-2z" fill="#5D5752" shape-rendering="crispEdges" /></g></g>
     </g>
   
 </svg>
