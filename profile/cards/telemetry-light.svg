@@ -42,7 +42,7 @@
     <text class="mono accent" x="24" y="28" font-size="12" font-weight="700" letter-spacing="1.5">PLATE 03</text>
     <text class="mono ink" x="108" y="28" font-size="12" font-weight="700" letter-spacing="1.5">/ LIVE TELEMETRY</text>
     <circle class="live-dot anim" cx="698" cy="24" r="3.5" fill="#C81D11" />
-    <text class="num dim" x="856" y="28" font-size="11" letter-spacing="0.8" text-anchor="end">PUBLIC · 2026-12-23</text>
+    <text class="num dim" x="856" y="28" font-size="11" letter-spacing="0.8" text-anchor="end">PUBLIC · 2026-12-24</text>
 
     
         <rect x="24.0" y="60" width="269.3" height="68" fill="#ECE7DD" stroke="#C81D11" stroke-width="1" />
